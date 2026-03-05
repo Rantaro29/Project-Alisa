@@ -1,0 +1,79 @@
+[
+  {
+    "type": "sticker",
+    "message_id": 26763,
+    "sender": "user",
+    "timestamp": "2025-10-21T15:22:26.051202",
+    "emojy": "🥺"
+  },
+  {
+    "type": "message",
+    "message_id": 26764,
+    "sender": "Алиса",
+    "timestamp": "2025-10-21T15:22:48.986758",
+    "text": "привет. мы знакомы?"
+  },
+  {
+    "type": "sticker",
+    "message_id": 26765,
+    "sender": "user",
+    "timestamp": "2025-10-21T15:23:09.473620",
+    "emojy": "🫥"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-10-21T15:23:30.440419",
+    "emoji": "👍",
+    "target_index": 26765
+  },
+  {
+    "type": "reply",
+    "message_id": 26766,
+    "sender": "Алиса",
+    "timestamp": "2025-10-21T15:23:36.706780",
+    "text": "ммм... ты кто?",
+    "reply_to": 26765
+  },
+  {
+    "type": "message",
+    "message_id": 26767,
+    "sender": "user",
+    "timestamp": "2025-10-21T15:23:45.703080",
+    "text": "Хахаха"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-10-21T15:24:02.259157",
+    "emoji": "👍",
+    "target_index": 26767
+  },
+  {
+    "type": "reply",
+    "message_id": 26768,
+    "sender": "Алиса",
+    "timestamp": "2025-10-21T15:24:08.553176",
+    "text": "ладно, серьёзно - ты кто?",
+    "reply_to": 26767
+  },
+  {
+    "type": "sticker",
+    "message_id": 26772,
+    "sender": "user",
+    "timestamp": "2025-10-21T15:28:52.143097",
+    "emojy": "🥰"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-10-21T15:29:10.599629",
+    "emoji": "👍",
+    "target_index": 26772
+  },
+  {
+    "type": "reply",
+    "message_id": 26773,
+    "sender": "Алиса",
+    "timestamp": "2025-10-21T15:29:16.600585",
+    "text": "ладно, серьёзно - ты кто?",
+    "reply_to": 26772
+  }
+]

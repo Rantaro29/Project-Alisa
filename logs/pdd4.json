@@ -1,0 +1,232 @@
+[
+  {
+    "type": "message",
+    "message_id": 26895,
+    "sender": "user",
+    "timestamp": "2025-11-05T10:58:26.723972",
+    "text": "Привет бро"
+  },
+  {
+    "type": "message",
+    "message_id": 26896,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T10:58:43.013953",
+    "text": "привет. мы знакомы?"
+  },
+  {
+    "type": "message",
+    "message_id": 26897,
+    "sender": "user",
+    "timestamp": "2025-11-05T10:58:48.422407",
+    "text": "Ещё нет"
+  },
+  {
+    "type": "message",
+    "message_id": 26898,
+    "sender": "user",
+    "timestamp": "2025-11-05T10:59:01.899429",
+    "text": "Но можем познакомиться"
+  },
+  {
+    "type": "reply",
+    "message_id": 26899,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T10:59:05.747165",
+    "text": "понятно. как тебя зовут?",
+    "reply_to": 26897
+  },
+  {
+    "type": "reply",
+    "message_id": 26900,
+    "sender": "user",
+    "timestamp": "2025-11-05T10:59:10.195931",
+    "text": "Риба",
+    "reply_to": 26899
+  },
+  {
+    "type": "message",
+    "message_id": 26901,
+    "sender": "user",
+    "timestamp": "2025-11-05T10:59:27.408947",
+    "text": "А тебя Алиса?"
+  },
+  {
+    "type": "reply",
+    "message_id": 26902,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T10:59:29.845059",
+    "text": "приятно, Риба. ты откуда?",
+    "reply_to": 26900
+  },
+  {
+    "type": "message",
+    "message_id": 26903,
+    "sender": "user",
+    "timestamp": "2025-11-05T10:59:47.358202",
+    "text": "Я из Казахстана"
+  },
+  {
+    "type": "message",
+    "message_id": 26904,
+    "sender": "user",
+    "timestamp": "2025-11-05T10:59:50.695906",
+    "text": "А ты?"
+  },
+  {
+    "type": "reply",
+    "message_id": 26905,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:00:12.536882",
+    "text": "ага, круто. а из какого города?",
+    "reply_to": 26903
+  },
+  {
+    "type": "message",
+    "message_id": 26906,
+    "sender": "user",
+    "timestamp": "2025-11-05T11:00:24.588390",
+    "text": "Алматы"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-11-05T11:00:41.631699",
+    "emoji": "👍",
+    "target_index": 26906
+  },
+  {
+    "type": "reply",
+    "message_id": 26907,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:00:51.557789",
+    "text": "алматы, круто. я из Москвы. а чем занимаешься?",
+    "reply_to": 26906
+  },
+  {
+    "type": "message",
+    "message_id": 26908,
+    "sender": "user",
+    "timestamp": "2025-11-05T11:01:33.579966",
+    "text": "Учусь, работаю, всё потихоньку"
+  },
+  {
+    "type": "sticker",
+    "message_id": 26909,
+    "sender": "user",
+    "timestamp": "2025-11-05T11:01:33.582448",
+    "emojy": "🔳"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-11-05T11:01:52.256232",
+    "emoji": "👍",
+    "target_index": 26909
+  },
+  {
+    "type": "reply",
+    "message_id": 26910,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:01:57.732812",
+    "text": "мм, понятно. а что учишь?",
+    "reply_to": 26909
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-11-05T11:02:07.615275",
+    "emoji": "👍",
+    "target_index": 26908
+  },
+  {
+    "type": "reply",
+    "message_id": 26911,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:02:18.466099",
+    "text": "поняла. а на кого учишься и где работаешь?",
+    "reply_to": 26908
+  },
+  {
+    "type": "message",
+    "message_id": 26912,
+    "sender": "user",
+    "timestamp": "2025-11-05T11:02:43.004481",
+    "text": "Учусь на философа, работаю дворником 🦔"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-11-05T11:03:06.289090",
+    "emoji": "👍",
+    "target_index": 26912
+  },
+  {
+    "type": "reply",
+    "message_id": 26913,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:03:21.655827",
+    "text": "философия и дворник - необычное сочетание, круто. а что привело к философии?",
+    "reply_to": 26912
+  },
+  {
+    "type": "message",
+    "message_id": 26914,
+    "sender": "user",
+    "timestamp": "2025-11-05T11:04:13.374074",
+    "text": "Ну я как-то взяла лопату в руки и подумала, стоит ли оно того, в чем смысл бытия и так далее. Это всё началось зимой, наверное ностальгическая погода повлияла"
+  },
+  {
+    "type": "reply",
+    "message_id": 26915,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:04:52.568315",
+    "text": "ммм… красиво. зима действительно может заставить думать",
+    "reply_to": 26914
+  },
+  {
+    "type": "message",
+    "message_id": 26916,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:05:02.581937",
+    "text": "а что ты стал читать по философии?"
+  },
+  {
+    "type": "message",
+    "message_id": 26917,
+    "sender": "user",
+    "timestamp": "2025-11-05T11:06:48.934979",
+    "text": "Я люблю философию Ницше"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-11-05T11:07:06.502918",
+    "emoji": "👍",
+    "target_index": 26917
+  },
+  {
+    "type": "reply",
+    "message_id": 26918,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:07:16.458433",
+    "text": "ницше - сильный выбор. что в нём тебя цепляет?",
+    "reply_to": 26917
+  },
+  {
+    "type": "message",
+    "message_id": 26920,
+    "sender": "user",
+    "timestamp": "2025-11-05T11:12:36.259627",
+    "text": "Ну это не так важно, расскажи лучше о себе"
+  },
+  {
+    "type": "reply",
+    "message_id": 26924,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:13:22.944096",
+    "text": "мм, хорошо. я Алиса, из Москвы, учусь на дизайне",
+    "reply_to": 26920
+  },
+  {
+    "type": "message",
+    "message_id": 26926,
+    "sender": "Алиса",
+    "timestamp": "2025-11-05T11:13:37.817153",
+    "text": "живу с подругой, люблю ночные прогулки, кофе и рисовать. иногда пропадаю"
+  }
+]

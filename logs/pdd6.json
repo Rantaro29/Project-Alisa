@@ -1,0 +1,17 @@
+[
+  {
+    "type": "sticker",
+    "message_id": 26170,
+    "sender": "user",
+    "timestamp": "2025-10-10T19:01:29.662137",
+    "emojy": "👏"
+  },
+  {
+    "type": "reply",
+    "message_id": 26171,
+    "sender": "Алиса",
+    "timestamp": "2025-10-10T19:02:02.992966",
+    "text": "привет. мы знакомы?",
+    "reply_to": 26170
+  }
+]

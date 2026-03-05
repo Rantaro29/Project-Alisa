@@ -1,0 +1,39 @@
+[
+  {
+    "type": "message",
+    "message_id": 25528,
+    "sender": "user",
+    "timestamp": "2025-08-27T12:07:55.200084",
+    "text": "приветик"
+  },
+  {
+    "type": "reply",
+    "message_id": 25530,
+    "sender": "Алиса",
+    "timestamp": "2025-08-27T12:08:13.222551",
+    "text": "привет. мы знакомы?",
+    "reply_to": 25528
+  },
+  {
+    "type": "reply",
+    "message_id": 25530,
+    "sender": "user",
+    "timestamp": "2025-08-27T12:08:13.790826",
+    "text": "привет. мы знакомы?",
+    "reply_to": 25528
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-08-27T12:08:40.005065",
+    "emoji": "👍",
+    "target_index": 25530
+  },
+  {
+    "type": "reply",
+    "message_id": 25535,
+    "sender": "Алиса",
+    "timestamp": "2025-08-27T12:08:46.075421",
+    "text": "ты кто?",
+    "reply_to": 25530
+  }
+]

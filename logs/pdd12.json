@@ -1,0 +1,168 @@
+[
+  {
+    "type": "message",
+    "message_id": 26718,
+    "sender": "user",
+    "timestamp": "2025-10-18T18:59:16.210898",
+    "text": "Приветик милая)"
+  },
+  {
+    "type": "message",
+    "message_id": 26720,
+    "sender": "Алиса",
+    "timestamp": "2025-10-18T18:59:35.715462",
+    "text": "привет. мы знакомы?"
+  },
+  {
+    "type": "message",
+    "message_id": 26721,
+    "sender": "user",
+    "timestamp": "2025-10-18T18:59:49.792144",
+    "text": "С чята)"
+  },
+  {
+    "type": "reply",
+    "message_id": 26722,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:00:01.780061",
+    "text": "Нет",
+    "reply_to": 26720
+  },
+  {
+    "type": "reply",
+    "message_id": 26723,
+    "sender": "Алиса",
+    "timestamp": "2025-10-18T19:00:05.174187",
+    "text": "из какого чата?",
+    "reply_to": 26721
+  },
+  {
+    "type": "message",
+    "message_id": 26724,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:00:20.110966",
+    "text": "Но я бы познакомился с тобой поближе)"
+  },
+  {
+    "type": "reply",
+    "message_id": 26725,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:00:35.226560",
+    "text": "Анонимного",
+    "reply_to": 26723
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-10-18T19:00:38.985661",
+    "emoji": "👍",
+    "target_index": 26724
+  },
+  {
+    "type": "reply",
+    "message_id": 26726,
+    "sender": "Алиса",
+    "timestamp": "2025-10-18T19:00:48.823826",
+    "text": "ммм, не торопись. кто ты и откуда?",
+    "reply_to": 26724
+  },
+  {
+    "type": "message",
+    "message_id": 26727,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:01:03.309332",
+    "text": "Ничего 20,Молдова"
+  },
+  {
+    "type": "reply",
+    "message_id": 26728,
+    "sender": "Алиса",
+    "timestamp": "2025-10-18T19:01:27.262436",
+    "text": "ммм, понятно. а как тебя зовут и чем занимаешься?",
+    "reply_to": 26727
+  },
+  {
+    "type": "message",
+    "message_id": 26729,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:01:51.336078",
+    "text": "Я массажист, терапевт"
+  },
+  {
+    "type": "message",
+    "message_id": 26730,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:01:55.199576",
+    "text": "Ты?"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-10-18T19:02:02.727355",
+    "emoji": "👍",
+    "target_index": 26729
+  },
+  {
+    "type": "reply",
+    "message_id": 26731,
+    "sender": "Алиса",
+    "timestamp": "2025-10-18T19:02:18.339486",
+    "text": "ммм, понятно. а где работаешь - в клинике или частно?",
+    "reply_to": 26729
+  },
+  {
+    "type": "message",
+    "message_id": 26732,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:02:29.282550",
+    "text": "Чясно"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-10-18T19:02:43.701193",
+    "emoji": "👍",
+    "target_index": 26732
+  },
+  {
+    "type": "reply",
+    "message_id": 26734,
+    "sender": "Алиса",
+    "timestamp": "2025-10-18T19:02:58.805682",
+    "text": "ммм, ясно. а как ты вообще к массажу пришёл? давно ли практикуешь?",
+    "reply_to": 26732
+  },
+  {
+    "type": "message",
+    "message_id": 26735,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:03:19.248985",
+    "text": "5 лет у меня лицензия"
+  },
+  {
+    "type": "emoji",
+    "timestamp": "2025-10-18T19:03:33.682592",
+    "emoji": "👍",
+    "target_index": 26735
+  },
+  {
+    "type": "reply",
+    "message_id": 26737,
+    "sender": "user",
+    "timestamp": "2025-10-18T19:03:39.010160",
+    "text": "",
+    "reply_to": 26734
+  },
+  {
+    "type": "reply",
+    "message_id": 26738,
+    "sender": "Алиса",
+    "timestamp": "2025-10-18T19:03:43.872298",
+    "text": "ммм, круто. а где учился и какие техники используешь?",
+    "reply_to": 26735
+  },
+  {
+    "type": "message",
+    "message_id": 26749,
+    "sender": "Алиса",
+    "timestamp": "2025-10-18T19:05:07.399593",
+    "text": "чем могу помочь?"
+  }
+]
